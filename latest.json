@@ -1,20 +1,20 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
- "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.6.apk",
- "size": 10044441,
- "sha256": "75b62065f97bf45769c0d41d42dfe0bc701f479d2aed45013a1bf3afb2ceab7b",
+ "versionCode": 8,
+ "versionName": "1.7",
+ "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.7.apk",
+ "size": 10260150,
+ "sha256": "cf67eb3956b4d7f0bb53b8441ece3344d7855397cbbfd35db8616408955dad2c",
  "abi": {
   "arm64-v8a": {
-   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.6-arm64.apk",
-   "size": 6531152,
-   "sha256": "9734ede283ed58b201bddc064885ed016055dcb2fa5af6140b6f1ee3e12b440d"
+   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.7-arm64.apk",
+   "size": 6746865,
+   "sha256": "679ef43ee483369b0a6d5ad53ed852b85e04d65615313747c481a10a4cfa0242"
   },
   "armeabi-v7a": {
-   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.6-arm32.apk",
-   "size": 5638606,
-   "sha256": "17606087f3625d0e9a602b5ecff6409ad3c7801315f460ac01fe402ffb3c4840"
+   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.7-arm32.apk",
+   "size": 5854315,
+   "sha256": "1c8127ba842f809100998323bcd75261dfc553ccb47358eed2d4f52964aeae4a"
   }
  },
- "notes": "Kuruş yuvarlaması düzeltildi, çift fiş ve yanlış tarih uyarısı eklendi."
+ "notes": "Ortak defter: başkaları siteden fiş girer, siz bildirim alıp onaylarsınız."
 }
