@@ -1,20 +1,20 @@
 {
- "versionCode": 6,
- "versionName": "1.5",
- "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.5.apk",
- "size": 10044325,
- "sha256": "c5e4857265673b434a5ea7c5e54aeb4cf4571dbaf2322269ada35f1aa5c0271e",
+ "versionCode": 7,
+ "versionName": "1.6",
+ "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.6.apk",
+ "size": 10044441,
+ "sha256": "75b62065f97bf45769c0d41d42dfe0bc701f479d2aed45013a1bf3afb2ceab7b",
  "abi": {
   "arm64-v8a": {
-   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.5-arm64.apk",
-   "size": 6531040,
-   "sha256": "147e2db378b2a92fccf425ae7413bb47552ace6edd1305bfb23aac3f2aa805ae"
+   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.6-arm64.apk",
+   "size": 6531152,
+   "sha256": "9734ede283ed58b201bddc064885ed016055dcb2fa5af6140b6f1ee3e12b440d"
   },
   "armeabi-v7a": {
-   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.5-arm32.apk",
-   "size": 5638490,
-   "sha256": "eea6e21b03eed6a7595177e1d583e48fcb62a71d0a8ff861ee37d34a9c0f8bed"
+   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.6-arm32.apk",
+   "size": 5638606,
+   "sha256": "17606087f3625d0e9a602b5ecff6409ad3c7801315f460ac01fe402ffb3c4840"
   }
  },
- "notes": "Tüm sezonun kazancı, tek tuşla Drive yedeği ve daha hızlı güncelleme."
+ "notes": "Kuruş yuvarlaması düzeltildi, çift fiş ve yanlış tarih uyarısı eklendi."
 }
