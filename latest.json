@@ -1,20 +1,20 @@
 {
- "versionCode": 8,
- "versionName": "1.7",
- "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.7.apk",
- "size": 10260150,
- "sha256": "cf67eb3956b4d7f0bb53b8441ece3344d7855397cbbfd35db8616408955dad2c",
+ "versionCode": 9,
+ "versionName": "1.8",
+ "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.8.apk",
+ "size": 10260710,
+ "sha256": "bb8b35f27b9a5f36260a21cab30739a23b91e7a414768e8cca6e30abdcd298fe",
  "abi": {
   "arm64-v8a": {
-   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.7-arm64.apk",
-   "size": 6746865,
-   "sha256": "679ef43ee483369b0a6d5ad53ed852b85e04d65615313747c481a10a4cfa0242"
+   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.8-arm64.apk",
+   "size": 6747425,
+   "sha256": "1bba98a29df95bf61f3d0dfd3255d00a306d2a83b9502540d4497f5109bc4577"
   },
   "armeabi-v7a": {
-   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.7-arm32.apk",
-   "size": 5854315,
-   "sha256": "1c8127ba842f809100998323bcd75261dfc553ccb47358eed2d4f52964aeae4a"
+   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.8-arm32.apk",
+   "size": 5854875,
+   "sha256": "3a22a7ca66280b574f9332dcbe27b3ccace610cdbad2a87c11683d14ee16f5da"
   }
  },
- "notes": "Ortak defter: başkaları siteden fiş girer, siz bildirim alıp onaylarsınız."
+ "notes": "Numarasız çift fiş uyarısı eklendi, telefon sıfırlanınca silinen fişlerin geri gelmesi önlendi."
 }
