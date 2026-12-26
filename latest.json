@@ -1,8 +1,20 @@
 {
- "versionCode": 5,
- "versionName": "1.4",
- "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.4.apk",
- "size": 12473719,
- "sha256": "f0fc52f235695776025fe34b78332ca0914ccea40191bee301b37ab1d2cf9064",
- "notes": "Uygulamanın adı Hal defteri oldu, simgesi yenilendi."
+ "versionCode": 6,
+ "versionName": "1.5",
+ "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.5.apk",
+ "size": 10044325,
+ "sha256": "c5e4857265673b434a5ea7c5e54aeb4cf4571dbaf2322269ada35f1aa5c0271e",
+ "abi": {
+  "arm64-v8a": {
+   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.5-arm64.apk",
+   "size": 6531040,
+   "sha256": "147e2db378b2a92fccf425ae7413bb47552ace6edd1305bfb23aac3f2aa805ae"
+  },
+  "armeabi-v7a": {
+   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-1.5-arm32.apk",
+   "size": 5638490,
+   "sha256": "eea6e21b03eed6a7595177e1d583e48fcb62a71d0a8ff861ee37d34a9c0f8bed"
+  }
+ },
+ "notes": "Tüm sezonun kazancı, tek tuşla Drive yedeği ve daha hızlı güncelleme."
 }
