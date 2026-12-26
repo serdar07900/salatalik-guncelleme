@@ -1,8 +1,8 @@
 {
- "versionCode": 3,
- "versionName": "1.2",
- "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/salatalik-defteri-1.2.apk",
- "size": 12473347,
- "sha256": "4e366766a204c50d30aa464f89aa344fc14a4bb546a5fe115c7bce597afc3b73",
- "notes": "Altta sekmeler var, uzun sayfa bitti. Farklı ürünler eklenebiliyor."
+ "versionCode": 4,
+ "versionName": "1.3",
+ "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/salatalik-defteri-1.3.apk",
+ "size": 12473355,
+ "sha256": "bc6744d1e69e4cefc919652c769c3c9b6da42d7a536c539638234d0e250a479e",
+ "notes": "Hal no kaldırıldı."
 }
