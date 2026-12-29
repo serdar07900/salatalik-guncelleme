@@ -1,20 +1,20 @@
 {
- "versionCode": 11,
- "versionName": "2.0",
- "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-2.0.apk",
- "size": 10411093,
- "sha256": "2fc6872d98832329e4e17a4338ce0b77cf1c52173c4b7d577de7bf251ca17e42",
+ "versionCode": 12,
+ "versionName": "2.1",
+ "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-2.1.apk",
+ "size": 10411225,
+ "sha256": "db2995be947bd4d5abc460e77f7236fc24a728707a744661752ef66e79a515c4",
  "abi": {
   "arm64-v8a": {
-   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-2.0-arm64.apk",
-   "size": 6897808,
-   "sha256": "1e60ae6ea422b88454e1420575b21b300a0472a4884a5c01f632dcaea7bea04d"
+   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-2.1-arm64.apk",
+   "size": 6897940,
+   "sha256": "c1ff5e924873b4f7fbae5989ab0320e8a10ff8da6deea0db69cf2aaebd937e6c"
   },
   "armeabi-v7a": {
-   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-2.0-arm32.apk",
-   "size": 6005258,
-   "sha256": "379c5d28439576a9d7191741966300cf4b863a0bdd93d115160b65839b8e51ec"
+   "url": "https://raw.githubusercontent.com/serdar07900/salatalik-guncelleme/main/hal-defteri-2.1-arm32.apk",
+   "size": 6005390,
+   "sha256": "5e869092ef4ae2b00b2388e4223a2c1829f8ca8898b2e15e84a14924110618bd"
   }
  },
- "notes": "Paralar sekmesi: halden aldığınız paralar ve halde kalan."
+ "notes": "Yedeğin nereye gittiğini yanlış söyleyen yazı düzeltildi."
 }
